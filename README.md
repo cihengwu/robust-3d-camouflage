@@ -88,7 +88,7 @@ The camouflage is optimized against **YOLOv3 only** and evaluated on the source 
   <em>Texture preview and rendered examples</em>
 </p>
 
-The paper reports a mean **AP@0.5 of 3.90%** across the source detector and seven black-box detectors. Lower AP@0.5 indicates stronger attacks.
+The paper reports a mean **AP@0.5 of 3.90%** across the source detector and seven black-box detectors.
 
 ## <a name="code"></a>💻 Code and Reproduction
 
