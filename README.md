@@ -50,11 +50,11 @@
 ## <a name="pipeline"></a>🧩 Pipeline
 
 <p align="center">
-  <img src="assets/overview.png" alt="Overview of the ADR, DDR, and TCO framework" width="900">
+  <img src="overview.png" alt="Overview of the ADR, DDR, and TCO framework" width="900">
 </p>
 
 <p align="center">
-  <em>Framework overview, reproduced from Figure 2 of the paper.</em>
+  <em>Framework overview</em>
 </p>
 
 ## <a name="contents"></a>🔗 Contents
@@ -79,13 +79,13 @@ The camouflage is optimized against **YOLOv3 only** and evaluated on the source 
 ## <a name="camouflage"></a>🎨 Camouflage Preview
 
 <p align="center">
-  <img src="assets/texture_preview.png" alt="Preview of our camouflage texture from Figure 1" width="150">
+  <img src="texture_preview.png" alt="Preview of our camouflage texture from Figure 1" width="150">
   &nbsp;
-  <img src="assets/rendered_examples.png" alt="Our camouflage in two rendered scenes" width="650">
+  <img src="rendered_examples.png" alt="Our camouflage in two rendered scenes" width="650">
 </p>
 
 <p align="center">
-  <em>Texture preview and rendered examples, reproduced from Figure 1. The examples use YOLOv3.</em>
+  <em>Texture preview and rendered examples</em>
 </p>
 
 The paper reports a mean **AP@0.5 of 3.90%** across the source detector and seven black-box detectors. Lower AP@0.5 indicates stronger attacks.
