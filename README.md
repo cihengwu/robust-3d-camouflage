@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <sup>*</sup> Corresponding authors: <strong>Min Liu</strong> and <strong>Naiyang Guan</strong>
+  <sup>*</sup> Corresponding authors
 </p>
 
 <p align="center">
