@@ -21,8 +21,6 @@
 
 <p align="center">
   <kbd>Paper &middot; Coming soon</kbd>
-  &nbsp;&nbsp;
-  <kbd>Code &middot; Coming soon</kbd>
 </p>
 
 <p align="center">
