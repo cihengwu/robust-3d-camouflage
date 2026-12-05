@@ -3,7 +3,16 @@
 </h1>
 
 <p align="center">
-  Ciheng Wu &nbsp;&middot;&nbsp; Min Liu &nbsp;&middot;&nbsp; Xiao Liu &nbsp;&middot;&nbsp; Minming Ye &nbsp;&middot;&nbsp; Chule Yang &nbsp;&middot;&nbsp; Naiyang Guan
+  Ciheng Wu<sup>1</sup> &nbsp;&middot;&nbsp; Min Liu<sup>1,*</sup> &nbsp;&middot;&nbsp; Xiao Liu<sup>2,1</sup> &nbsp;&middot;&nbsp; Minming Ye<sup>2,1</sup> &nbsp;&middot;&nbsp; Chule Yang<sup>1</sup> &nbsp;&middot;&nbsp; Naiyang Guan<sup>1,*</sup>
+</p>
+
+<p align="center">
+  <sup>1</sup> Academy of Military Science, Beijing, China<br>
+  <sup>2</sup> Shanghai Jiao Tong University, Shanghai, China
+</p>
+
+<p align="center">
+  <sup>*</sup> Corresponding authors: <strong>Min Liu</strong> and <strong>Naiyang Guan</strong>
 </p>
 
 <p align="center">
@@ -18,32 +27,63 @@
 
 <!-- After publication, replace the Paper placeholder above with a link to the paper. -->
 
+## <a name="news"></a>🔥 News
+
+- **2026-11-30:** Our paper is accepted at **AAAI 2027 (Main Track)**.
+
 ---
 
-## Overview
-
-This repository accompanies our AAAI 2027 paper on robust 3D adversarial camouflage across object detectors and physical conditions. Our framework combines **Appearance Dependency Reduction (ADR)**, **Detector Dependency Reduction (DDR)**, and **Tail-Aware Condition Optimization (TCO)** to address appearance, detector, and condition dependencies.
-
-<!--
-To display the final texture, upload texture.png to the repository root,
-then remove this comment's opening and closing markers.
+## <a name="pipeline"></a>🧩 Pipeline
 
 <p align="center">
-  <img src="texture.png" alt="Final adversarial camouflage texture" width="720">
+  <img src="assets/overview.png" alt="Overview of the ADR, DDR, and TCO framework" width="900">
 </p>
-<p align="center">
-  <em>Final adversarial camouflage texture.</em>
-</p>
--->
 
-## Code
+<p align="center">
+  <em>Framework overview, reproduced from Figure 2 of the paper.</em>
+</p>
+
+## <a name="contents"></a>🔗 Contents
+
+- [Overview](#overview)
+- [Camouflage Preview](#camouflage)
+- [Code and Reproduction](#code)
+- [Citation](#citation)
+
+## <a name="overview"></a>📌 Overview
+
+This is the project repository for **Robust 3D Adversarial Camouflage Across Detectors and Conditions**, accepted to **AAAI 2027 (Main Track)**.
+
+We study full-surface vehicle camouflage that transfers across object detectors and physical conditions. The framework combines three components:
+
+- **Appearance Dependency Reduction (ADR):** structured multi-scale UV representation and observation-guided appearance composition.
+- **Detector Dependency Reduction (DDR):** class-agnostic regional supervision from pre-NMS detector evidence.
+- **Tail-Aware Condition Optimization (TCO):** mean-worst transformation risk and visibility-balanced texture updates.
+
+The camouflage is optimized against **YOLOv3 only** and evaluated on the source detector and **seven black-box detectors**.
+
+## <a name="camouflage"></a>🎨 Camouflage Preview
+
+<p align="center">
+  <img src="assets/texture_preview.png" alt="Preview of our camouflage texture from Figure 1" width="150">
+  &nbsp;
+  <img src="assets/rendered_examples.png" alt="Our camouflage in two rendered scenes" width="650">
+</p>
+
+<p align="center">
+  <em>Texture preview and rendered examples, reproduced from Figure 1. The examples use YOLOv3.</em>
+</p>
+
+The paper reports a mean **AP@0.5 of 3.90%** across the source detector and seven black-box detectors. Lower AP@0.5 indicates stronger attacks.
+
+## <a name="code"></a>💻 Code and Reproduction
 
 **Coming soon.**
 
-Training and evaluation code is being prepared for release.
+Source code, environment setup, training configurations, and evaluation instructions are being prepared for release.
 
-## Citation
+## <a name="citation"></a>📎 Citation
 
-If you use the adversarial camouflage textures provided in this repository or build upon our work in your research, please cite our paper.
+If you use the adversarial camouflage textures from this work or build upon our method in your research, **please cite our paper**.
 
 <!-- The official BibTeX entry will be added here after publication. -->
