@@ -88,11 +88,6 @@ The camouflage is optimized against **YOLOv3 only** and evaluated on the source 
 
 The paper reports a mean **AP@0.5 of 3.90%** across the source detector and seven black-box detectors.
 
-## <a name="code"></a>💻 Code and Reproduction
-
-**Coming soon.**
-
-Source code, environment setup, training configurations, and evaluation instructions are being prepared for release.
 
 ## <a name="citation"></a>📎 Citation
 
