@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <sup>*</sup> Corresponding authors
+  <sup>*</sup> Corresponding authors: <strong>Min Liu</strong> and <strong>Naiyang Guan</strong>
 </p>
 
 <p align="center">
@@ -23,6 +23,20 @@
   <kbd>Paper &middot; Coming soon</kbd>
   &nbsp;&nbsp;
   <kbd>Code &middot; Coming soon</kbd>
+</p>
+
+<p align="center">
+  <a href="https://github.com/cihengwu/robust-3d-camouflage/archive/HEAD.zip">
+    <img src="https://img.shields.io/badge/downloads-ZIP-green.svg" alt="Download ZIP">
+  </a>
+  &nbsp;
+  <a href="https://github.com/cihengwu/robust-3d-camouflage">
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=cihengwu.robust-3d-camouflage&amp;left_text=visitors" alt="Visitors">
+  </a>
+  &nbsp;
+  <a href="https://github.com/cihengwu/robust-3d-camouflage/stargazers">
+    <img src="https://img.shields.io/github/stars/cihengwu/robust-3d-camouflage.svg?style=social" alt="GitHub Stars">
+  </a>
 </p>
 
 <!-- After publication, replace the Paper placeholder above with a link to the paper. -->
