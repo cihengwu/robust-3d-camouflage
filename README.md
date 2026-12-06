@@ -59,7 +59,6 @@
 
 - [Overview](#overview)
 - [Camouflage Preview](#camouflage)
-- [Code and Reproduction](#code)
 - [Citation](#citation)
 
 ## <a name="overview"></a>📌 Overview
