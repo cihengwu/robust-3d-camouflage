@@ -1,5 +1,5 @@
 <h1 align="center">
-  <strong>Robust 3D Adversarial Camouflage<br>Across Detectors and Conditions</strong>
+  <strong>[AAAI 2027]Robust 3D Adversarial Camouflage<br>Across Detectors and Conditions</strong>
 </h1>
 
 <p align="center">
