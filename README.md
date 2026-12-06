@@ -16,10 +16,6 @@
 </p>
 
 <p align="center">
-  <strong>Accepted to AAAI 2027 (Main Track)</strong>
-</p>
-
-<p align="center">
   <kbd>Paper &middot; Coming soon</kbd>
 </p>
 
